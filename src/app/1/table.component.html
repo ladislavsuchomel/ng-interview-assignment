@@ -1,0 +1,21 @@
+<h1>NN data:</h1>
+
+<table>
+  <thead>
+    @for (header of headers | keyvalue; track header) {
+      <th>{{header.value}}</th>
+    }
+  </thead>
+
+  <tbody>
+    @for (item of data; track item) {
+      <tr>
+        @for (header of headers | keyvalue; track header) {
+          <td>
+            {{ item[header.key] }}
+          </td>
+        }
+      </tr>
+    }
+  </tbody>
+</table>
