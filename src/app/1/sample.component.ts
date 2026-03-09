@@ -12,11 +12,7 @@ import {
   selector: 'app-sample-component',
   imports: [TableComponent],
   template: `
-    <app-table-component [data]="dataA" [headers]="{paramA: 'Param A', paramB: 'param B', paramC: 'param C', paramD: 'param D'}"></app-table-component>
-    <app-table-component [data]="dataB" [headers]="{paramE: 'Param E', paramF: 'param F', paramH: 'param H', paramG: 'param G'}"></app-table-component>
-    <app-table-component [data]="dataC"></app-table-component>
-    <app-table-component [data]="dataD"></app-table-component>
-    <app-table-component [data]="dataE"></app-table-component>
+    <app-table-component></app-table-component>
   `
 })
 export class SampleComponent {
